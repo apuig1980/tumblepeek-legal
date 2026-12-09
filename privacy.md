@@ -42,8 +42,9 @@ Sin tu consentimiento, los anuncios no son personalizados. El juego es el mismo 
 
 ## 4. Terceros que tratan datos
 Actúan como encargados o como responsables independientes según su papel. Cada uno tiene su propia política.
-- **AppLovin (MAX)**: muestra los anuncios y gestiona la mediación. [applovin.com/privacy](https://www.applovin.com/privacy/)
-- **Google (AdMob)**: anunciante en la mediación. [policies.google.com/privacy](https://policies.google.com/privacy)
+- **Google (AdMob)**: muestra los anuncios y gestiona el consentimiento. [policies.google.com/privacy](https://policies.google.com/privacy).
+  Cómo usa Google los datos de las apps de sus socios:
+  [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
 - **Google (Firebase Analytics, Crashlytics y Remote Config)**: analítica, informes de fallos y configuración remota.
   [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
 - **Apple (App Store, StoreKit)**: descarga, pago y compras.
@@ -58,7 +59,7 @@ No vendemos tus datos.
 - Progreso y ajustes: hasta que borres el juego.
 - Datos de uso: el plazo de conservación configurado en Google Analytics (máximo 14 meses).
 - Datos de fallos: 90 días (Crashlytics).
-- Datos de publicidad: según las políticas de AppLovin y Google.
+- Datos de publicidad: según las políticas de Google.
 
 ## 6. Tus opciones
 - **Rastreo (Apple)**: Ajustes de iOS → Privacidad y seguridad → Rastreo → Tumblepeek.

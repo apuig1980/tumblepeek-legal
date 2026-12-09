@@ -5,7 +5,8 @@ lang: es
 
 # Tumblepeek
 
-Juego de puzles para iOS.
+Juego de puzles para iOS · A puzzle game for iOS.
 
-- [Política de privacidad](privacy.html)
-- Contacto: [tumblepeek@outlook.com](mailto:tumblepeek@outlook.com)
+- [Soporte](support.html) · [Support](support-en.html)
+- [Política de privacidad](privacy.html) · [Privacy Policy](privacy-en.html)
+- Contacto · Contact: [tumblepeek@outlook.com](mailto:tumblepeek@outlook.com)

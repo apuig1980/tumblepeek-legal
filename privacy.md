@@ -81,3 +81,6 @@ padre, madre o tutor y crees que un menor nos ha dado datos, escríbenos y los b
 
 ## 9. Cambios
 Si esta política cambia, se publica aquí con la fecha nueva. Si el cambio es importante, se avisará en el juego.
+
+---
+English version: [privacy-en.html](https://apuig1980.github.io/tumblepeek-legal/privacy-en.html)

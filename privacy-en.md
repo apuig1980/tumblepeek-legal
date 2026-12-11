@@ -5,7 +5,7 @@ lang: en
 
 # Tumblepeek Privacy Policy
 
-Last updated: December 9, 2026
+Last updated: December 11, 2026
 
 Tumblepeek is a puzzle game for iOS. This policy explains what data is processed when you play, what it is used for
 and what you can decide.
@@ -21,18 +21,22 @@ Tumblepeek has no accounts and does not ask for your name, email, contacts, phot
 - **Game usage data**: levels started and completed, attempts, hints, screens viewed, ads viewed and purchases. They
   are tied to a random installation identifier, not to your name or a user ID.
 - **Crash data**: a technical report when the game closes because of an error (device model, iOS version, screen and
-  level you were on).
+  level you were on), with a random installation identifier. It is sent even if you do not accept analytics.
+- **Notice when the game opens**: the crash-report component notifies Google each time the game opens. The notice carries the
+  installation identifier, device model, iOS version and IP address, even if you do not accept analytics.
 - **Advertising data**: advertising identifier (IDFA) only if you allow it in Apple's prompt; identifier for vendors
   (IDFV); IP address and approximate country or region; ads shown and taps.
 - **Purchase**: if you buy "Remove ads", the game receives the purchase confirmation from Apple. Payment is handled by
-  Apple: we never see your payment details.
+  Apple: we never see your payment details. The purchase component is made by Unity. When you tap buy, and when the purchase
+  completes, fails or is cancelled, it sends Unity the identifier for vendors (IDFV), device model, iOS version, language, device
+  storage, boot time, install date, product and price. If the purchase completes, it also sends the transaction number and Apple's receipt.
 
 ## 3. What it is used for and on what legal basis
 | Purpose | Data | Legal basis |
 |---|---|---|
 | Making the game work and remembering your progress | Progress and settings (on the device) | Performance of the service you request by playing |
 | Activating "Remove ads" and restoring it | Purchase | Performance of the purchase contract |
-| Fixing crashes | Crash data | Legitimate interest in the game working well, without personally identifying data |
+| Fixing crashes | Crash data and the notice when the game opens | Legitimate interest in the game working well, without personally identifying data |
 | Checking whether an update is needed and adjusting how often ads appear | Installation identifier | Legitimate interest |
 | Learning which levels are hardest and improving the game | Usage data | Consent in the EEA, the UK and Switzerland; legitimate interest elsewhere |
 | Showing ads, which pay for the free game | Advertising data | Legitimate interest for non-personalized ads |
@@ -47,6 +51,8 @@ They act as processors or as independent controllers depending on their role. Ea
   [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
 - **Google (Firebase Analytics, Crashlytics and Remote Config)**: analytics, crash reports and remote configuration.
   [firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+- **Unity (Unity IAP)**: the component that handles the purchase. It only receives data if you try to buy.
+  [unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)
 - **Apple (App Store, StoreKit)**: download, payment and purchases.
   [apple.com/legal/privacy](https://www.apple.com/legal/privacy/)
 
